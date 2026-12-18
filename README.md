@@ -17,13 +17,6 @@ Calculadora feita em HTML, CSS e JavaScript puro, sem bibliotecas. Cada conta fi
 
 Não precisa de instalar nada. Descarrega o repositório e abre o ficheiro `index.html` no navegador.
 
-```
-git clone https://github.com/SEU-UTILIZADOR/calculadora-js.git
-cd calculadora-js
-```
-
-Para publicar online, ativa o GitHub Pages em Settings > Pages, escolhendo a branch `main`.
-
 ## Estrutura
 
 ```
@@ -36,12 +29,6 @@ calculadora-js/
 ## O que aprendi
 
 A parte mais interessante foi evitar o `eval()`. Em vez disso, a expressão é dividida em tokens e lida por um parser recursivo, uma função para somas e subtrações, outra para multiplicações e divisões. É assim que a precedência fica certa sem abrir brechas de segurança.
-
-## Ideias para continuar
-
-- Parênteses
-- Memória (M+, M-, MR)
-- Tema claro
 
 ## Autor
 
